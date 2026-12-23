@@ -1,6 +1,0 @@
-**/node_modules
-**/.git
-site
-frontend/dist
-frontend/public/python
-frontend/tests
